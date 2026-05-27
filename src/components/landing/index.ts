@@ -1,0 +1,9 @@
+export { HeroSection } from './HeroSection';
+export { ProblemsSection } from './ProblemsSection';
+export { FeaturesSection } from './FeaturesSection';
+export { RoadmapShowcase } from './RoadmapShowcase';
+export { ProgressShowcase } from './ProgressShowcase';
+export { CareerPathSection } from './CareerPathSection';
+export { TestimonialsSection } from './TestimonialsSection';
+export { CTASection } from './CTASection';
+export { LandingFooter } from './LandingFooter';
